@@ -1,5 +1,4 @@
 
-https://github.com/user-attachments/assets/2295223f-2732-4c28-9555-bbb1769d2fa9
 # Arduino Traffic Light Control System
 
 An Arduino Uno based Traffic Light Control System featuring Red, Yellow, and Green LEDs with real-time status messages (`STOP!`, `GET READY`, `GO!`) displayed on the Serial Monitor.
